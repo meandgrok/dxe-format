@@ -1,0 +1,18 @@
+version: aleph0.03
+parent: 246792d8bed803cae1e9dd7133ba9b3b062bb2bbe8f1585210f42f108bc87da5
+maker: example-author
+maker_key: ed25519:ntpqjfr4yuoo6ybrojhkdi5ypsgiicbim65acxuxlxi3dfklojpq
+tps: 1792704332
+note: sign off
+content_sha256: 51b36121eab208a2d0da328445fe77cefc97f003122d6949536932cbf0a6b53e
+line_hash: 23a338ee8a29ca0440e5f2428eed767925f6aba95720282a8756e524ef16858b
+dx_name: M2X2.6-example-author-eortr3ukfh.card-hush-crow-trace-ribbon
+sig: xxxcfcgt4srtyxjxjhtgncm5ygtxseqvlumyxqktncdw3tomvnhphzchmjizbvj4ie4njbu3b6tyglusizbsccnk5sl5thgkatpm2ay
+<---
+# Welcome to this text file!
+## This is an example of the simple markdown file.
+
+You probably love files! I know I do!
+
+- example-author
+---@

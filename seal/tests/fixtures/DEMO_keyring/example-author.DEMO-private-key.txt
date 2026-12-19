@@ -1,0 +1,4 @@
+# DEMO KEY - PUBLICLY KNOWN - NEVER USE FOR REAL WORK
+maker: example-author
+seed_hex: b4ee2233614cdc217f98c343d7637ff5104aaf329d769e63804f0adfc9d4dc18
+public: ed25519:ntpqjfr4yuoo6ybrojhkdi5ypsgiicbim65acxuxlxi3dfklojpq

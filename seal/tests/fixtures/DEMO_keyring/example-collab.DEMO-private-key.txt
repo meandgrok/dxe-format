@@ -1,0 +1,4 @@
+# DEMO KEY - PUBLICLY KNOWN - NEVER USE FOR REAL WORK
+maker: example-collab
+seed_hex: 6f2abce66558a195159573aa3f1b3e8dfc7fb42e20798a7f30b9b8e26af5f2ce
+public: ed25519:tjb6w2tjauucyroni7zg2t7nwx3llv2krlur3drnc5skwtxw3chq

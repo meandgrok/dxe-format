@@ -1,0 +1,16 @@
+version: aleph0.02
+parent: 4ed6ee698e65d3fcbab8655d7d174d9ce8fe1d0f6e636ca32c05a3c1dca7b877
+maker: example-author
+maker_key: ed25519:ntpqjfr4yuoo6ybrojhkdi5ypsgiicbim65acxuxlxi3dfklojpq
+tps: 1792699387
+note: add love
+content_sha256: 665cc0ae64fb137cdf225b813a091989fa9ffab49ff0ee84fa23f01b174ad591
+line_hash: 246792d8bed803cae1e9dd7133ba9b3b062bb2bbe8f1585210f42f108bc87da5
+dx_name: M2X2.6-example-author-ertzfwf63a.queen-hill-token-nod-fable
+sig: n4m53l5i7t2elygbfyywmgnkdfays74z2iwraq5mcuepkam2pa4oe74ixedohhkm65jfver2guzvy54fcr7sfttl6bfxop2aclyd4bq
+<---
+# Welcome to this text file!
+## This is an example of the simple markdown file.
+
+You probably love files! I know I do!
+---@

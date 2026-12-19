@@ -1,0 +1,14 @@
+version: aleph0.01
+parent: 0bf580b354b419658fbfb0e65e5774ffb50a8330a25da21e7768ec3bef3b3621
+maker: example-author
+maker_key: ed25519:ntpqjfr4yuoo6ybrojhkdi5ypsgiicbim65acxuxlxi3dfklojpq
+tps: 1792695787
+note: add subtitle
+content_sha256: 05c039dfabe2a67d1a89a4bb48fa0fda39cd2c1fa307966fc5821d34724c0a87
+line_hash: 4ed6ee698e65d3fcbab8655d7d174d9ce8fe1d0f6e636ca32c05a3c1dca7b877
+dx_name: M2X2.6-example-author-j3lo42momx.page-hug-trace-lake-ring
+sig: 4xkmj6glajfxwoddl5irpc3zlpeonnobldtpk7lwhkbd4bijnplrzuyn6h5aurficphlhejk27ap7d5ixtx7vpfaxtfa7zmz6oyiiaq
+<---
+# Welcome to this text file!
+## This is an example of the simple markdown file.
+---@

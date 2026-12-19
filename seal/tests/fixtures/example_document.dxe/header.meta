@@ -1,0 +1,14 @@
+dx_pip: M2X2.6-example-collab-uoqkow23qn.hush-prism-secret-pearl-pearl
+version_ctrl: v.bet1.04
+type_class: storage-unit
+<---
+can_edit: yes
+maker_mark: example-collab
+origin_maker: example-author
+genesis: M2X2.6-example-author-bp2ybm2uwq.take-bloom-apple-sleep-compass
+genesis_hash: 0bf580b354b419658fbfb0e65e5774ffb50a8330a25da21e7768ec3bef3b3621
+anchor: publish genesis_hash publicly (OpenTimestamps / site log)
+keyring:
+  example-author: ed25519:ntpqjfr4yuoo6ybrojhkdi5ypsgiicbim65acxuxlxi3dfklojpq   # DEMO
+  example-collab: ed25519:tjb6w2tjauucyroni7zg2t7nwx3llv2krlur3drnc5skwtxw3chq   # DEMO
+---@

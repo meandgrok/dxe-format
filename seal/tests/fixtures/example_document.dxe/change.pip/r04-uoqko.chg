@@ -1,0 +1,20 @@
+version: bet1.04
+parent: 23a338ee8a29ca0440e5f2428eed767925f6aba95720282a8756e524ef16858b
+maker: example-collab
+maker_key: ed25519:tjb6w2tjauucyroni7zg2t7nwx3llv2krlur3drnc5skwtxw3chq
+tps: 1792710000
+note: fork: collab adds a verse
+content_sha256: af68131d67435439a9686781070c8a7643ae337fa9fb889e6d63bc4113b302cc
+line_hash: a3a0a75b5b8343c9d4b5db6d0d28575fe232ffb816b1d670529eb2dc81b9bdf2
+dx_name: M2X2.6-example-collab-uoqkow23qn.hush-prism-secret-pearl-pearl
+sig: rjb7xrhj3pe6ou7y5nkzwvlzvebpst736qaznvcenkbdk74dcy5c3d2q3itnf465kd4wrto6jzivpvra224njhtryyrsxw5zw6sbqbi
+<---
+# Welcome to this text file!
+## This is an example of the simple markdown file.
+
+You probably love files! I know I do!
+
+- example-author
+
+> and I loved it enough to keep writing. - example-collab
+---@

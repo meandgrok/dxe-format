@@ -1,0 +1,20 @@
+dx_pip: M2X2.6-example-collab-uoqkow23qn.hush-prism-secret-pearl-pearl
+version_ctrl: v.bet1.04
+type_class: xbase record
+<---
+store:
+  filename: example_document.dxe
+  maker: example-author
+  collaborators: [example-collab]
+  type: markdown
+  pip_count: 5
+tps:
+  last_modified: 1792710000
+contents:
+  pips:
+    - header.meta
+    - text.mat
+    - version.pip
+    - change.pip
+    - meta.xbase
+---@

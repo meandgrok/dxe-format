@@ -1,0 +1,13 @@
+version: aleph0.00
+parent: GENESIS
+maker: example-author
+maker_key: ed25519:ntpqjfr4yuoo6ybrojhkdi5ypsgiicbim65acxuxlxi3dfklojpq
+tps: 1792692187
+note: new dxe
+content_sha256: 046e4a09abea8228a2972b881adc61b961f1081794d889098f440d0ac5bb3d93
+line_hash: 0bf580b354b419658fbfb0e65e5774ffb50a8330a25da21e7768ec3bef3b3621
+dx_name: M2X2.6-example-author-bp2ybm2uwq.take-bloom-apple-sleep-compass
+sig: shm5e673lhoevcahjesvbmoo2deqjzxlicd2etkveslk7tk7orwf62wjsmrgum7lt7jikx33dpyt3tjb7n4sklw6stju5vdyyewiqdq
+<---
+# Welcome to this text file!
+---@
